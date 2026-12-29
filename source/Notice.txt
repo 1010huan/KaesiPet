@@ -1,0 +1,40 @@
+卡俄斯 · 非官方同人桌宠
+Built with Llama
+
+默认角色与改版
+卡俄斯出自《战双帕弥什》，角色形象版权归库洛游戏所有。
+本桌宠是由 1010浣 制作的非官方免费二创作品，禁止商用和盈利。
+默认黑衣 Q2 由 1010浣 制作并允许随本免费桌宠提供。
+本次特许适用于由作者随免费桌宠提供的黑衣 Q2 完整文件及其在桌宠内的展示。VRM 中保留原有通用限制。
+该特许未向接收者授予单独提取模型或贴图、移作他用、再配布或销售的权利，也不覆盖用户自行导入的 PMX。
+不含额外 PMX、转换缓存和模型源工程。角色形象、模型和各项美术的使用范围独立于程序许可。
+本改版与 MateEngine 开发者、游戏官方无隶属或背书关系。
+
+引擎及资源
+MateEngine X3.3.0 Hotfix 1，Johnson Jason (Shiny) 及贡献者。
+原引擎的界面、字体、音效、动作及其他资源按原许可使用，署名 Shiny。
+原始发布 https://github.com/shinyflvre/Mate-Engine/releases/tag/Public-Release-X3.3.0
+对应上游代码 https://github.com/shinyflvre/Mate-Engine/tree/Public-Release-X3.3.0
+许可全文见同目录 MateEngine-LICENSE.md。适用原始许可的部分保留各自许可。
+改版包括角色驱动与交互、菜单、游戏联动、本地问答、形态管理、相对路径启动和内置角色清理。
+改动的引擎程序集包括 Assembly-CSharp.dll、UnityEngine.UI.dll、undream.llmunity.Runtime.dll 和 Kirurobo.UniWindowController.dll。
+Kirurobo 的 UniWindowController 0.9.6（MIT）在 UpdateClickThrough 中增加头顶时钟的命中判断，在拖动期间按窗口尺寸调整跨屏抓取位置，保留原作者署名与许可。
+「导入卡俄斯皮肤.exe」负责打开 MateEngine_Q/KaesiSkinWindow.exe，后者仅在用户选择文件后执行本机适配。
+改动源码及构建脚本见配套 KaesiPet-Source.zip。对应基线提交 81070656239a80683f28630d8891ef0d3b6b5537。
+公开测试版 r50 的定制代码、构建脚本和引擎基线见 https://github.com/1010huan/KaesiPet/tree/r50
+配套发行件与校验值见 https://github.com/1010huan/KaesiPet/releases/tag/r50
+本版不附带微软 VC++ 运行库安装程序。需要时请手动下载并按微软许可使用。
+https://aka.ms/vc14/vc_redist.x64.exe
+第三方版权通知和原始出处见 ThirdParty/INDEX.md。原引擎 NOTICE 原件见 ThirdParty/MateEngine-original-NOTICE.txt。
+运行包说明目录另附第三方组件与版本.txt 及构建输入校验.txt，分别列出原生库和程序集实测版本及本次构建素材摘要。
+本包未提供对引擎默认角色的使用授权，已经移除其模型及贴图。
+
+本地聊天
+本版没有随附 Qwen。上游许可原文中的旧组件说明仅供追溯，实际随包模型如下。
+Llama 3.2 is licensed under the Llama 3.2 Community License, Copyright © Meta Platforms, Inc. All Rights Reserved.
+Llama 3.2 3B Instruct，Q4_K_M 量化版
+https://huggingface.co/hugging-quants/Llama-3.2-3B-Instruct-Q4_K_M-GGUF
+模型许可全文位于 MateEngine_Q/MateEngineX_Data/StreamingAssets/LLAMA 3.2 COMMUNITY LICENSE.txt
+可接受使用政策 https://www.llama.com/llama3_2/use-policy/
+推理库和对应的 llama.cpp.LICENSE.txt 保留于 StreamingAssets 的 undreamai 子目录。
+
